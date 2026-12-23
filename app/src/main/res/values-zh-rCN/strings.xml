@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoTap</string>
+    <string name="accessibility_service_label">AutoTap 无障碍执行器</string>
+    <string name="accessibility_service_desc">用于读取界面文案并执行自动点击、滑动和文本输入。</string>
+
+    <!-- Common actions -->
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_close">关闭</string>
+    <string name="action_create">创建</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_got_it">知道了</string>
+    <string name="action_reset_default">恢复默认</string>
+    <string name="action_add_step">添加步骤</string>
+    <string name="action_run_flow">运行流程</string>
+    <string name="action_stop_flow">停止执行</string>
+    <string name="action_more_options">更多操作</string>
+    <string name="action_move_up">上移</string>
+    <string name="action_move_down">下移</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_clear_logs">清空日志</string>
+    <string name="action_on">开</string>
+    <string name="action_off">关</string>
+
+    <!-- Execution modes -->
+    <string name="mode_accessibility">无障碍</string>
+    <string name="mode_shizuku">Shizuku</string>
+    <string name="mode_root">Root</string>
+    <string name="status_running">运行中</string>
+    <string name="status_pending_short">%1$s 待配</string>
+    <string name="status_checking">正在检测 %1$s…</string>
+    <string name="status_detecting">正在检测…</string>
+    <string name="status_a11y_ready">无障碍服务已连接</string>
+    <string name="status_a11y_not_ready">请在系统无障碍设置中开启 AutoTap 无障碍执行器</string>
+    <string name="status_a11y_action">去开启</string>
+    <string name="status_shizuku_not_running">Shizuku 服务未运行，请先启动 Shizuku 应用</string>
+    <string name="status_shizuku_refresh">刷新状态</string>
+    <string name="status_shizuku_old">当前 Shizuku 版本过低，请升级</string>
+    <string name="status_shizuku_not_granted">Shizuku 正在运行，但尚未授权给 AutoTap</string>
+    <string name="status_shizuku_grant">申请授权</string>
+    <string name="status_shizuku_ready">Shizuku 已授权 (%1$s)</string>
+    <string name="status_shizuku_test_failed">Shizuku 执行测试失败: %1$s</string>
+    <string name="status_shizuku_recheck">重新检测</string>
+    <string name="status_root_ready">Root 已就绪 (%1$s)</string>
+    <string name="status_root_not_ready">未检测到 Root 授权 (请在 Magisk/KernelSU 中允许)</string>
+    <string name="status_root_retry">重新申请 Root</string>
+
+    <!-- Overflow menu -->
+    <string name="menu_group_mode">执行模式</string>
+    <string name="menu_group_flow">流程管理</string>
+    <string name="menu_group_tools">工具与说明</string>
+    <string name="menu_refresh_status">刷新状态</string>
+    <string name="menu_new_flow">新建流程</string>
+    <string name="menu_duplicate_flow">复制流程</string>
+    <string name="menu_rename_flow">重命名流程</string>
+    <string name="menu_import_export">导入 / 导出</string>
+    <string name="menu_delete_flow">删除当前流程</string>
+    <string name="menu_floating_picker">悬浮取词球</string>
+    <string name="menu_popup_watcher">弹窗守卫</string>
+    <string name="menu_about">关于与说明</string>
+
+    <!-- Main screen -->
+    <string name="section_steps">执行步骤</string>
+    <string name="steps_count">%1$d 步</string>
+    <string name="steps_empty">暂无步骤</string>
+    <string name="step_badge_running">执行中</string>
+    <string name="step_badge_optional">可选</string>
+    <string name="console_title">执行日志</string>
+    <string name="console_waiting">等待执行…</string>
+
+    <!-- Step types -->
+    <string name="step_open_app">打开应用</string>
+    <string name="step_open_app_short">打开</string>
+    <string name="step_click_text">查找并点击</string>
+    <string name="step_click_text_short">点击</string>
+    <string name="step_input_text">输入文本</string>
+    <string name="step_input_text_short">输入</string>
+    <string name="step_swipe">滑动</string>
+    <string name="step_swipe_short">滑动</string>
+    <string name="step_tap_point">点击坐标</string>
+    <string name="step_tap_point_short">坐标</string>
+    <string name="step_wait">等待</string>
+    <string name="step_wait_short">等待</string>
+    <string name="step_back">返回</string>
+    <string name="step_back_short">返回</string>
+
+    <!-- Step summaries -->
+    <string name="summary_open_app_empty">未填写包名</string>
+    <string name="summary_click_text">%1$s \"%2$s\" · 滚%3$d次</string>
+    <string name="summary_match_exact">精确</string>
+    <string name="summary_match_contains">包含</string>
+    <string name="summary_optional_suffix"> · 可选</string>
+    <string name="summary_input_text">\"%1$s\"</string>
+    <string name="summary_input_empty">未填写文本</string>
+    <string name="summary_input_clear"> · 先清空</string>
+    <string name="summary_swipe">%1$s · %2$dms</string>
+    <string name="summary_tap_point">(%1$d, %2$d)</string>
+    <string name="summary_wait">%1$d ms</string>
+    <string name="summary_back">系统返回键</string>
+
+    <!-- Swipe directions -->
+    <string name="swipe_up">向上</string>
+    <string name="swipe_down">向下</string>
+    <string name="swipe_left">向左</string>
+    <string name="swipe_right">向右</string>
+
+    <!-- Step editor -->
+    <string name="editor_title_add">添加步骤</string>
+    <string name="editor_title_edit">编辑步骤</string>
+    <string name="editor_label_component">包名或组件 (pkg / pkg/activity)</string>
+    <string name="editor_hint_component">com.android.settings 或 pkg/.Activity</string>
+    <string name="editor_btn_pick_app">选应用</string>
+    <string name="editor_btn_pick_activity">选 Activity</string>
+    <string name="editor_label_target_text">目标文案 / desc / id</string>
+    <string name="editor_hint_target_text">例如: 我的设备</string>
+    <string name="editor_toggle_exact">精确匹配</string>
+    <string name="editor_toggle_optional">找不到跳过（可选）</string>
+    <string name="editor_label_max_scrolls">最大滚动次数</string>
+    <string name="editor_label_timeout">超时 (ms)</string>
+    <string name="editor_label_input_text">输入内容</string>
+    <string name="editor_hint_input_text">向当前聚焦的输入框输入文本</string>
+    <string name="editor_toggle_clear_before">输入前先清空原有内容</string>
+    <string name="editor_input_note">请先点击聚焦目标输入框，再执行输入步骤。</string>
+    <string name="editor_label_swipe_dir">滑动方向</string>
+    <string name="editor_label_duration">持续时长 (ms)</string>
+    <string name="editor_label_tap_x">X 坐标 (px)</string>
+    <string name="editor_label_tap_y">Y 坐标 (px)</string>
+    <string name="editor_tap_hint">可用悬浮取词球查看节点坐标作为参考。</string>
+    <string name="editor_label_wait_ms">等待时长 (ms)</string>
+    <string name="editor_back_note">发送一次系统返回键</string>
+
+    <!-- App & Activity pickers -->
+    <string name="picker_app_title">选择应用</string>
+    <string name="picker_app_subtitle">%1$d 个应用</string>
+    <string name="picker_app_search">搜索应用名或包名</string>
+    <string name="picker_app_empty">未找到匹配应用</string>
+    <string name="picker_app_pick_page">选页面</string>
+    <string name="picker_activity_title">选择 Activity</string>
+    <string name="picker_activity_subtitle">%1$s · %2$d 个</string>
+    <string name="picker_activity_only_pkg">仅用包名</string>
+    <string name="picker_activity_search">搜索 Activity 类名或标题</string>
+    <string name="picker_activity_exported_only">仅显示 exported</string>
+    <string name="picker_activity_loading">正在读取 Activity 列表…</string>
+    <string name="picker_activity_empty">未找到匹配的 Activity</string>
+    <string name="picker_activity_exported">exported</string>
+    <string name="picker_activity_internal">internal</string>
+
+    <!-- Flow dialogs -->
+    <string name="dialog_new_flow_title">新建流程</string>
+    <string name="dialog_rename_flow_title">重命名流程</string>
+    <string name="dialog_flow_name_label">流程名称</string>
+    <string name="dialog_flow_name_hint">例如: 打开蓝牙</string>
+    <string name="default_new_flow_name">新流程</string>
+    <string name="default_flow_unnamed">未命名流程</string>
+    <string name="default_copy_suffix">副本</string>
+
+    <!-- Popup watcher dialog -->
+    <string name="watcher_title">弹窗/广告守卫</string>
+    <string name="watcher_subtitle">查找目标时顺带关闭干扰</string>
+    <string name="watcher_enable">启用自动关闭弹窗/广告</string>
+    <string name="watcher_max_triggers">每步最多自动关弹窗次数 (1-10，防死循环)</string>
+    <string name="watcher_keywords_label">关闭词（每行一个，精确匹配）</string>
+    <string name="watcher_keywords_hint">例如:\n跳过\n我知道了\n暂不更新</string>
+
+    <!-- Transfer dialog -->
+    <string name="transfer_title">导入 / 导出</string>
+    <string name="transfer_subtitle_export">JSON 配置分享与备份</string>
+    <string name="transfer_subtitle_import">自动识别单条或多条流程</string>
+    <string name="transfer_tab_export">导出</string>
+    <string name="transfer_tab_import">导入</string>
+    <string name="transfer_scope_current">当前流程</string>
+    <string name="transfer_scope_all">全部 (%1$d)</string>
+    <string name="transfer_export_summary_single">将导出: %1$s</string>
+    <string name="transfer_export_summary_all">将导出全部 %1$d 条流程</string>
+    <string name="transfer_export_with_watcher">附带弹窗/广告守卫配置</string>
+    <string name="transfer_export_no_watcher">不含弹窗/广告守卫配置</string>
+    <string name="transfer_include_watcher">包含弹窗守卫配置</string>
+    <string name="transfer_copy_json">复制 JSON</string>
+    <string name="transfer_share">系统分享</string>
+    <string name="transfer_export_file">导出为 .json 文件</string>
+    <string name="transfer_pick_file">选择文件</string>
+    <string name="transfer_paste_clipboard">粘贴剪贴板</string>
+    <string name="transfer_json_label">JSON 内容</string>
+    <string name="transfer_json_hint">粘贴 AutoTap 导出的 JSON 或从上方选择文件</string>
+    <string name="transfer_parse_preview">解析预览</string>
+    <string name="transfer_clipboard_empty">剪贴板中没有有效 JSON</string>
+    <string name="transfer_invalid_json">JSON 格式无效</string>
+    <string name="transfer_parsed_count">已解析 %1$d 条流程</string>
+    <string name="transfer_parsed_item">%1$s (%2$d步)</string>
+    <string name="transfer_replace_all">替换全部现有流程</string>
+    <string name="transfer_apply_watcher">同时覆盖弹窗守卫 (%1$d 词)</string>
+    <string name="transfer_replace_warning">将清空现有流程，仅保留本次导入内容</string>
+    <string name="transfer_confirm_replace">替换导入</string>
+    <string name="transfer_confirm_append">追加导入</string>
+    <string name="transfer_share_title_single">分享 AutoTap 流程</string>
+    <string name="transfer_share_title_all">分享 AutoTap 全部流程</string>
+
+    <!-- About & Guide -->
+    <string name="about_title">关于与使用说明</string>
+    <string name="about_subtitle">AutoTap v1.0.0</string>
+    <string name="guide_1_title">1. 三种执行模式</string>
+    <string name="guide_1_body">无障碍：在系统无障碍设置中开启 AutoTap 无障碍执行器即可使用，无需电脑或 Root；响应快，但仅能启动导出的 Activity。\nShizuku：先启动并授权 Shizuku，通过 shell 权限执行 am start、uiautomator 和 input。\nRoot：在 Magisk / KernelSU 中给 AutoTap 授予 su 权限，可启动未导出的内部 Activity。</string>
+    <string name="guide_2_title">2. 编排流程与步骤</string>
+    <string name="guide_2_body">顶部横向条用于切换流程，右上角「更多」菜单可切换模式、新建/复制/重命名/删除流程和导入导出。点击底部「添加步骤」选择动作：\n打开应用：支持填 pkg、pkg/.Activity 或 pkg/full.Activity，并内置应用和 Activity 选择器。\n查找并点击：匹配文案、desc 或 viewId，支持精确匹配、最大滚动次数、超时和「找不到跳过（可选）」。\n输入文本：向当前聚焦的输入框输入内容（可选先清空）。\n滑动：支持上下左右四个方向和自定义持续时长。\n点击坐标：按屏幕像素坐标点击。\n等待 / 返回：毫秒暂停或发送系统返回键。</string>
+    <string name="guide_3_title">3. 查找与滚动规则</string>
+    <string name="guide_3_body">只匹配屏幕可见范围内的节点，按「精确 text &gt; 精确 desc &gt; 包含 text &gt; 包含 desc &gt; viewId」打分，并优先可点击节点。\n当前屏未找到时会向下滚动，直到找到、达到最大滚动次数、页面指纹不再变化（到底）或超时为止。</string>
+    <string name="guide_4_title">4. 悬浮取词球</string>
+    <string name="guide_4_body">从右上角「更多」菜单开启悬浮球（首次需授予悬浮窗权限）。悬浮球会自动贴边吸附并在空闲时半透明减少遮挡。切到目标 App 后点一下球即可抓取可见节点、查看坐标并追加点击步骤。</string>
+    <string name="guide_5_title">5. 弹窗/广告守卫</string>
+    <string name="guide_5_body">从右上角「更多」菜单进入配置。找不到目标时会先按精确匹配扫描可点击的关闭词，并自动避开当前步骤的目标词。\n「每步最多自动关弹窗次数」限制单个步骤里最多自动点掉几次干扰（防死循环），进入下一步后计数重置。</string>
+    <string name="guide_6_title">6. 实时进度通知</string>
+    <string name="guide_6_body">运行流程时通过 Live Updates 通知展示当前步骤和 Bitmap 进度图标（如 1/5）。点击停止会立即撤回通知，执行失败时会直接展示具体失败原因。</string>
+    <string name="guide_7_title">7. 导入与导出</string>
+    <string name="guide_7_body">支持导出当前流程或全部流程为 JSON，可选择是否附带弹窗守卫配置，并支持复制、系统分享或 SAF 文件导入导出。导入自动识别单/多条流程并重新生成 ID，默认追加，也可按需替换或覆盖守卫配置。</string>
+
+    <!-- Preset flows -->
+    <string name="preset_device_os">我的设备 → OS</string>
+    <string name="preset_settings_wifi">设置 · WLAN</string>
+
+    <!-- Notifications -->
+    <string name="notif_live_channel">实时执行进度</string>
+    <string name="notif_live_desc">以 Live Updates 实时活动形式展示当前执行步骤</string>
+    <string name="notif_step_open">打开 %1$s</string>
+    <string name="notif_step_click">点 %1$s</string>
+    <string name="notif_step_input">输入 %1$s</string>
+    <string name="notif_step_swipe">滑动 %1$s</string>
+    <string name="notif_step_tap">点击 (%1$d,%2$d)</string>
+    <string name="notif_step_wait">等 %1$dms</string>
+    <string name="notif_step_back">返回</string>
+    <string name="notif_done">执行完成</string>
+    <string name="notif_failed">执行失败</string>
+
+    <!-- Floating picker -->
+    <string name="picker_channel_name">悬浮取词球</string>
+    <string name="picker_notif_title">悬浮取词球运行中</string>
+    <string name="picker_notif_text">切到目标 App 后点击悬浮球抓取节点</string>
+    <string name="picker_no_overlay_perm">未授予悬浮窗权限，无法开启取词球</string>
+    <string name="picker_panel_title">选择要添加的文案</string>
+    <string name="picker_panel_subtitle">%1$s · %2$d 个节点</string>
+    <string name="picker_btn_recapture">重抓</string>
+    <string name="picker_btn_stop">关球</string>
+    <string name="picker_search_hint">筛选文案 / viewId</string>
+    <string name="picker_empty_match">无匹配节点</string>
+    <string name="picker_clickable">可点击</string>
+    <string name="picker_btn_add">+ 添加</string>
+    <string name="picker_toast_not_ready">%1$s 未就绪</string>
+    <string name="picker_toast_empty">当前页未读到文案节点</string>
+    <string name="picker_toast_failed">抓取失败</string>
+    <string name="picker_toast_added">已添加到流程: %1$s</string>
+
+    <!-- Logs & toasts -->
+    <string name="toast_exported">已导出 JSON 文件</string>
+    <string name="toast_export_failed">导出失败</string>
+    <string name="toast_read_failed">读取文件失败</string>
+    <string name="toast_copied">已复制 JSON</string>
+    <string name="log_exported">已导出 JSON 文件</string>
+    <string name="log_export_failed">导出失败: %1$s</string>
+    <string name="log_read_failed">读取导入文件失败: %1$s</string>
+    <string name="log_copied">已复制 JSON 到剪贴板</string>
+    <string name="log_mode_switched">已切换到 %1$s 模式</string>
+    <string name="log_shizuku_start_hint">请先打开并启动 Shizuku 服务</string>
+    <string name="log_flow_keep_one">至少保留一个流程</string>
+    <string name="log_flow_duplicated">已复制流程: %1$s</string>
+    <string name="log_flow_renamed">已重命名流程: %1$s</string>
+    <string name="log_watcher_enabled">弹窗守卫已开启（%1$d 个关闭词）</string>
+    <string name="log_watcher_disabled">弹窗守卫已关闭</string>
+    <string name="log_import_replaced">已替换全部流程 %1$d 条</string>
+    <string name="log_import_appended">已追加导入 %1$d 条流程</string>
+    <string name="log_import_watcher_suffix">，并更新弹窗守卫</string>
+    <string name="log_flow_empty_steps">当前流程没有步骤</string>
+    <string name="log_picker_started">已开启悬浮取词球，切到目标 App 后点击球即可抓取</string>
+    <string name="log_picker_stopped">已关闭悬浮取词球</string>
+    <string name="log_picker_failed">悬浮取词失败: %1$s</string>
+    <string name="log_picker_empty">悬浮取词: 当前页未读到文案节点</string>
+    <string name="log_picker_captured">悬浮取词抓到 %1$d 个文案节点</string>
+    <string name="log_picker_added">已添加步骤: 点击 \"%1$s\"</string>
+
+    <!-- Runner & backend logs -->
+    <string name="run_not_ready">%1$s 未就绪: %2$s</string>
+    <string name="run_start">开始执行 [%1$s]，模式: %2$s</string>
+    <string name="run_done">流程执行完成，共 %1$d 步</string>
+    <string name="run_cancelled">任务已手动停止</string>
+    <string name="run_exception">执行异常: %1$s</string>
+    <string name="run_open_app">[%1$d] 打开应用: %2$s</string>
+    <string name="run_open_app_ok">[%1$d] 已发起启动 %2$s</string>
+    <string name="run_wait">[%1$d] 等待 %2$dms</string>
+    <string name="run_back">[%1$d] 执行返回</string>
+    <string name="run_input">[%1$d] 输入文本: \"%2$s\"</string>
+    <string name="run_input_ok">[%1$d] 已完成输入</string>
+    <string name="run_input_empty">[%1$d] 输入内容不能为空</string>
+    <string name="run_swipe">[%1$d] 向%2$s滑动 (%3$dms)</string>
+    <string name="run_tap">[%1$d] 点击坐标 (%2$d, %3$d)</string>
+    <string name="run_click_empty">[%1$d] 目标文案不能为空</string>
+    <string name="run_click_start">[%1$d] 查找%2$s文案%3$s: \"%4$s\"</string>
+    <string name="run_click_optional_tag">（可选）</string>
+    <string name="run_click_found">[%1$d] 找到 \"%2$s\"，点击 (%3$d, %4$d)</string>
+    <string name="run_click_ok">[%1$d] 已点击 \"%2$s\"</string>
+    <string name="run_watcher_hit">[%1$d] 命中弹窗守卫 \"%2$s\" (%3$d/%4$d)，点击 (%5$d, %6$d)</string>
+    <string name="run_watcher_fail">[%1$d] 守卫点击失败: %2$s</string>
+    <string name="run_scroll">[%1$d] 当前屏未找到，向下滚动 (%2$d/%3$d)</string>
+    <string name="run_bottom_reached">[%1$d] 页面已滚动到底，继续短暂重试</string>
+    <string name="run_optional_skipped">[%1$d] 未找到可选文案 \"%2$s\"，已跳过</string>
+    <string name="run_timeout">[%1$d] 超时未找到文案 \"%2$s\"%3$s</string>
+    <string name="run_timeout_dump_err">（最后错误: %1$s）</string>
+    <string name="run_timeout_visible_nodes"> | 当前屏文案: %1$s</string>
+    <string name="run_fail_short_timeout">超时未找到: \"%1$s\"</string>
+    <string name="run_dump_timeout">读取节点超时</string>
+
+    <!-- Backend errors -->
+    <string name="err_target_empty">包名或组件名不能为空</string>
+    <string name="err_target_invalid">格式非法，应为 pkg 或 pkg/activity: %1$s</string>
+    <string name="err_launcher_missing">找不到应用启动入口: %1$s</string>
+    <string name="err_launch_security">无障碍模式无法启动 %1$s（可能未导出或需权限，可切到 Root 模式）: %2$s</string>
+    <string name="err_activity_missing">找不到 Activity: %1$s</string>
+    <string name="err_launch_failed">启动 %1$s 失败: %2$s</string>
+    <string name="err_a11y_disconnected">无障碍服务未连接</string>
+    <string name="err_a11y_no_nodes">当前窗口未读取到无障碍节点</string>
+    <string name="err_dump_failed">读取界面节点失败: %1$s</string>
+    <string name="err_node_invalid">节点坐标无效: %1$s</string>
+    <string name="err_click_failed">点击失败: %1$s</string>
+    <string name="err_swipe_failed">滑动失败: %1$s</string>
+    <string name="err_back_failed">返回失败: %1$s</string>
+    <string name="err_input_failed">输入文本失败: %1$s</string>
+    <string name="err_input_no_focus">未找到可编辑的聚焦输入框</string>
+    <string name="err_shizuku_disconnected">Shizuku 服务未连接</string>
+    <string name="err_shizuku_no_perm">未获得 Shizuku 权限</string>
+    <string name="err_cmd_timeout">命令执行超时 (%1$dms)</string>
+</resources>

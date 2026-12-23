@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoTap</string>
+    <string name="accessibility_service_label">AutoTap Accessibility Runner</string>
+    <string name="accessibility_service_desc">Reads on-screen UI text and performs automated taps, swipes, and text input.</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_create">Create</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_reset_default">Reset Default</string>
+    <string name="action_add_step">Add Step</string>
+    <string name="action_run_flow">Run Flow</string>
+    <string name="action_stop_flow">Stop</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_move_up">Move up</string>
+    <string name="action_move_down">Move down</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear_logs">Clear logs</string>
+    <string name="action_on">ON</string>
+    <string name="action_off">OFF</string>
+
+    <!-- Execution modes -->
+    <string name="mode_accessibility">Accessibility</string>
+    <string name="mode_shizuku">Shizuku</string>
+    <string name="mode_root">Root</string>
+    <string name="status_running">Running</string>
+    <string name="status_pending_short">%1$s · Setup</string>
+    <string name="status_checking">Checking %1$s…</string>
+    <string name="status_detecting">Detecting…</string>
+    <string name="status_a11y_ready">Accessibility service connected</string>
+    <string name="status_a11y_not_ready">Enable AutoTap Accessibility Runner in system settings</string>
+    <string name="status_a11y_action">Enable</string>
+    <string name="status_shizuku_not_running">Shizuku service is not running. Start Shizuku first.</string>
+    <string name="status_shizuku_refresh">Refresh</string>
+    <string name="status_shizuku_old">Shizuku version is too old. Please update.</string>
+    <string name="status_shizuku_not_granted">Shizuku is running, awaiting permission for AutoTap</string>
+    <string name="status_shizuku_grant">Grant</string>
+    <string name="status_shizuku_ready">Shizuku ready (%1$s)</string>
+    <string name="status_shizuku_test_failed">Shizuku test failed: %1$s</string>
+    <string name="status_shizuku_recheck">Recheck</string>
+    <string name="status_root_ready">Root ready (%1$s)</string>
+    <string name="status_root_not_ready">Root permission denied (allow in Magisk / KernelSU)</string>
+    <string name="status_root_retry">Retry Root</string>
+
+    <!-- Overflow menu -->
+    <string name="menu_group_mode">Execution Mode</string>
+    <string name="menu_group_flow">Flow Management</string>
+    <string name="menu_group_tools">Tools &amp; Info</string>
+    <string name="menu_refresh_status">Refresh Status</string>
+    <string name="menu_new_flow">New Flow</string>
+    <string name="menu_duplicate_flow">Duplicate Flow</string>
+    <string name="menu_rename_flow">Rename Flow</string>
+    <string name="menu_import_export">Import / Export</string>
+    <string name="menu_delete_flow">Delete Current Flow</string>
+    <string name="menu_floating_picker">Floating Picker</string>
+    <string name="menu_popup_watcher">Popup Watcher</string>
+    <string name="menu_about">About &amp; Guide</string>
+
+    <!-- Main screen -->
+    <string name="section_steps">Steps</string>
+    <string name="steps_count">%1$d steps</string>
+    <string name="steps_empty">No steps yet</string>
+    <string name="step_badge_running">Running</string>
+    <string name="step_badge_optional">Optional</string>
+    <string name="console_title">Logs</string>
+    <string name="console_waiting">Waiting to run…</string>
+
+    <!-- Step types -->
+    <string name="step_open_app">Open App</string>
+    <string name="step_open_app_short">Open</string>
+    <string name="step_click_text">Find &amp; Click</string>
+    <string name="step_click_text_short">Click</string>
+    <string name="step_input_text">Input Text</string>
+    <string name="step_input_text_short">Input</string>
+    <string name="step_swipe">Swipe</string>
+    <string name="step_swipe_short">Swipe</string>
+    <string name="step_tap_point">Tap Point</string>
+    <string name="step_tap_point_short">Tap</string>
+    <string name="step_wait">Wait</string>
+    <string name="step_wait_short">Wait</string>
+    <string name="step_back">Back</string>
+    <string name="step_back_short">Back</string>
+
+    <!-- Step summaries -->
+    <string name="summary_open_app_empty">Package name not set</string>
+    <string name="summary_click_text">%1$s \"%2$s\" · scroll %3$d</string>
+    <string name="summary_match_exact">Exact</string>
+    <string name="summary_match_contains">Contains</string>
+    <string name="summary_optional_suffix"> · Optional</string>
+    <string name="summary_input_text">\"%1$s\"</string>
+    <string name="summary_input_empty">Empty text</string>
+    <string name="summary_input_clear"> · Clear first</string>
+    <string name="summary_swipe">%1$s · %2$dms</string>
+    <string name="summary_tap_point">(%1$d, %2$d)</string>
+    <string name="summary_wait">%1$d ms</string>
+    <string name="summary_back">System back key</string>
+
+    <!-- Swipe directions -->
+    <string name="swipe_up">Up</string>
+    <string name="swipe_down">Down</string>
+    <string name="swipe_left">Left</string>
+    <string name="swipe_right">Right</string>
+
+    <!-- Step editor -->
+    <string name="editor_title_add">Add Step</string>
+    <string name="editor_title_edit">Edit Step</string>
+    <string name="editor_label_component">Package or component (pkg / pkg/activity)</string>
+    <string name="editor_hint_component">com.android.settings or pkg/.Activity</string>
+    <string name="editor_btn_pick_app">Pick App</string>
+    <string name="editor_btn_pick_activity">Pick Activity</string>
+    <string name="editor_label_target_text">Target text / desc / id</string>
+    <string name="editor_hint_target_text">e.g. About phone</string>
+    <string name="editor_toggle_exact">Exact match</string>
+    <string name="editor_toggle_optional">Skip if not found (optional)</string>
+    <string name="editor_label_max_scrolls">Max scrolls</string>
+    <string name="editor_label_timeout">Timeout (ms)</string>
+    <string name="editor_label_input_text">Text to input</string>
+    <string name="editor_hint_input_text">Type into focused field</string>
+    <string name="editor_toggle_clear_before">Clear existing text first</string>
+    <string name="editor_input_note">Focuses the target field first (e.g. tap it), then inputs text.</string>
+    <string name="editor_label_swipe_dir">Swipe direction</string>
+    <string name="editor_label_duration">Duration (ms)</string>
+    <string name="editor_label_tap_x">X (px)</string>
+    <string name="editor_label_tap_y">Y (px)</string>
+    <string name="editor_tap_hint">Use the floating picker coordinates as reference.</string>
+    <string name="editor_label_wait_ms">Wait duration (ms)</string>
+    <string name="editor_back_note">Sends one system back key event.</string>
+
+    <!-- App & Activity pickers -->
+    <string name="picker_app_title">Select App</string>
+    <string name="picker_app_subtitle">%1$d apps</string>
+    <string name="picker_app_search">Search app name or package</string>
+    <string name="picker_app_empty">No matching apps</string>
+    <string name="picker_app_pick_page">Pages</string>
+    <string name="picker_activity_title">Select Activity</string>
+    <string name="picker_activity_subtitle">%1$s · %2$d items</string>
+    <string name="picker_activity_only_pkg">Package only</string>
+    <string name="picker_activity_search">Search Activity class or label</string>
+    <string name="picker_activity_exported_only">Exported only</string>
+    <string name="picker_activity_loading">Loading Activities…</string>
+    <string name="picker_activity_empty">No matching Activities</string>
+    <string name="picker_activity_exported">exported</string>
+    <string name="picker_activity_internal">internal</string>
+
+    <!-- Flow dialogs -->
+    <string name="dialog_new_flow_title">New Flow</string>
+    <string name="dialog_rename_flow_title">Rename Flow</string>
+    <string name="dialog_flow_name_label">Flow name</string>
+    <string name="dialog_flow_name_hint">e.g. Open Bluetooth</string>
+    <string name="default_new_flow_name">New Flow</string>
+    <string name="default_flow_unnamed">Untitled Flow</string>
+    <string name="default_copy_suffix">Copy</string>
+
+    <!-- Popup watcher dialog -->
+    <string name="watcher_title">Popup / Ad Watcher</string>
+    <string name="watcher_subtitle">Dismisses interruptions while searching</string>
+    <string name="watcher_enable">Auto-dismiss popups / ads</string>
+    <string name="watcher_max_triggers">Max dismissals per step (1-10, prevents loops)</string>
+    <string name="watcher_keywords_label">Dismiss keywords (one per line, exact match)</string>
+    <string name="watcher_keywords_hint">e.g.\n跳过\n我知道了\n暂不更新</string>
+
+    <!-- Transfer dialog -->
+    <string name="transfer_title">Import / Export</string>
+    <string name="transfer_subtitle_export">Share or back up flows as JSON</string>
+    <string name="transfer_subtitle_import">Auto-detects single or multiple flows</string>
+    <string name="transfer_tab_export">Export</string>
+    <string name="transfer_tab_import">Import</string>
+    <string name="transfer_scope_current">Current</string>
+    <string name="transfer_scope_all">All (%1$d)</string>
+    <string name="transfer_export_summary_single">Exporting: %1$s</string>
+    <string name="transfer_export_summary_all">Exporting all %1$d flows</string>
+    <string name="transfer_export_with_watcher">Includes popup watcher settings</string>
+    <string name="transfer_export_no_watcher">Excludes popup watcher settings</string>
+    <string name="transfer_include_watcher">Include popup watcher config</string>
+    <string name="transfer_copy_json">Copy JSON</string>
+    <string name="transfer_share">Share</string>
+    <string name="transfer_export_file">Export .json file</string>
+    <string name="transfer_pick_file">Pick File</string>
+    <string name="transfer_paste_clipboard">Paste Clipboard</string>
+    <string name="transfer_json_label">JSON content</string>
+    <string name="transfer_json_hint">Paste exported AutoTap JSON or pick a file above</string>
+    <string name="transfer_parse_preview">Parse &amp; Preview</string>
+    <string name="transfer_clipboard_empty">No valid JSON in clipboard</string>
+    <string name="transfer_invalid_json">Invalid JSON format</string>
+    <string name="transfer_parsed_count">Parsed %1$d flow(s)</string>
+    <string name="transfer_parsed_item">%1$s (%2$d steps)</string>
+    <string name="transfer_replace_all">Replace all existing flows</string>
+    <string name="transfer_apply_watcher">Overwrite popup watcher (%1$d terms)</string>
+    <string name="transfer_replace_warning">Existing flows will be cleared and replaced</string>
+    <string name="transfer_confirm_replace">Replace</string>
+    <string name="transfer_confirm_append">Append</string>
+    <string name="transfer_share_title_single">Share AutoTap Flow</string>
+    <string name="transfer_share_title_all">Share All AutoTap Flows</string>
+
+    <!-- About & Guide -->
+    <string name="about_title">About &amp; Guide</string>
+    <string name="about_subtitle">AutoTap v1.0.0</string>
+    <string name="guide_1_title">1. Three Execution Modes</string>
+    <string name="guide_1_body">Accessibility: Enable AutoTap Accessibility Runner in system settings. Fast, no PC or Root needed; can launch exported Activities.\nShizuku: Start and authorize Shizuku to run am start, uiautomator, and input.\nRoot: Grant su in Magisk / KernelSU to launch non-exported internal Activities.</string>
+    <string name="guide_2_title">2. Flows &amp; Steps</string>
+    <string name="guide_2_body">Switch flows in the top strip; use the overflow menu (⋮) to switch modes, create, duplicate, rename, import/export, or delete flows.\nOpen App: Supports pkg, pkg/.Activity, or pkg/full.Activity with built-in pickers.\nFind &amp; Click: Match text, content-desc, or viewId with exact match, scroll limit, timeout, and optional skip.\nInput Text: Type text into the focused field (with optional clear).\nSwipe: Swipe Up / Down / Left / Right with custom duration.\nTap Point: Tap exact screen coordinates (px).\nWait / Back: Pause in milliseconds or send the system back key.</string>
+    <string name="guide_3_title">3. Matching &amp; Scrolling</string>
+    <string name="guide_3_body">Only visible on-screen nodes are matched, scored by exact text &gt; exact desc &gt; partial text &gt; partial desc &gt; viewId, favoring clickable controls.\nScrolls downward when not found until matched, max scrolls reached, bottom detected, or timeout.</string>
+    <string name="guide_4_title">4. Floating Picker</string>
+    <string name="guide_4_body">Enable from the overflow menu (requires overlay permission). The small bubble snaps to screen edges and dims when idle. Tap it in any target app to capture visible nodes, inspect coordinates, filter, and append a click step.</string>
+    <string name="guide_5_title">5. Popup / Ad Watcher</string>
+    <string name="guide_5_body">Configure from the overflow menu. When a target is not found, exact-matching clickable dismiss keywords are tapped automatically while avoiding the current step target.\nMax dismissals per step prevents infinite loops and resets for each step.</string>
+    <string name="guide_6_title">6. Live Updates Notification</string>
+    <string name="guide_6_body">Shows the current step label and Bitmap progress badge (e.g. 1/5) during execution. Stopping cancels it; failures show the actual error reason.</string>
+    <string name="guide_7_title">7. Import &amp; Export</string>
+    <string name="guide_7_body">Export the current flow or all flows as JSON via clipboard, system share, or .json file (SAF). Import auto-detects single/multiple flows, regenerates IDs, appends by default, and optionally replaces flows or watcher config.</string>
+
+    <!-- Preset flows -->
+    <string name="preset_device_os">My Device → OS</string>
+    <string name="preset_settings_wifi">Settings · WLAN</string>
+
+    <!-- Notifications -->
+    <string name="notif_live_channel">Live Execution Progress</string>
+    <string name="notif_live_desc">Shows the current automation step as a Live Update</string>
+    <string name="notif_step_open">Open %1$s</string>
+    <string name="notif_step_click">Tap %1$s</string>
+    <string name="notif_step_input">Input %1$s</string>
+    <string name="notif_step_swipe">Swipe %1$s</string>
+    <string name="notif_step_tap">Tap (%1$d,%2$d)</string>
+    <string name="notif_step_wait">Wait %1$dms</string>
+    <string name="notif_step_back">Back</string>
+    <string name="notif_done">Completed</string>
+    <string name="notif_failed">Failed</string>
+
+    <!-- Floating picker -->
+    <string name="picker_channel_name">Floating Picker</string>
+    <string name="picker_notif_title">Floating picker active</string>
+    <string name="picker_notif_text">Switch to target app and tap bubble to capture</string>
+    <string name="picker_no_overlay_perm">Overlay permission required for floating picker</string>
+    <string name="picker_panel_title">Pick node to add</string>
+    <string name="picker_panel_subtitle">%1$s · %2$d nodes</string>
+    <string name="picker_btn_recapture">Retry</string>
+    <string name="picker_btn_stop">Hide</string>
+    <string name="picker_search_hint">Filter text / viewId</string>
+    <string name="picker_empty_match">No matching nodes</string>
+    <string name="picker_clickable">clickable</string>
+    <string name="picker_btn_add">+ Add</string>
+    <string name="picker_toast_not_ready">%1$s not ready</string>
+    <string name="picker_toast_empty">No visible text nodes found</string>
+    <string name="picker_toast_failed">Capture failed</string>
+    <string name="picker_toast_added">Added: %1$s</string>
+
+    <!-- Logs & toasts -->
+    <string name="toast_exported">Exported JSON file</string>
+    <string name="toast_export_failed">Export failed</string>
+    <string name="toast_read_failed">Failed to read file</string>
+    <string name="toast_copied">Copied JSON</string>
+    <string name="log_exported">Exported JSON file</string>
+    <string name="log_export_failed">Export failed: %1$s</string>
+    <string name="log_read_failed">Import read failed: %1$s</string>
+    <string name="log_copied">Copied JSON to clipboard</string>
+    <string name="log_mode_switched">Switched to %1$s mode</string>
+    <string name="log_shizuku_start_hint">Please open and start Shizuku first</string>
+    <string name="log_flow_keep_one">Keep at least one flow</string>
+    <string name="log_flow_duplicated">Duplicated flow: %1$s</string>
+    <string name="log_flow_renamed">Renamed flow: %1$s</string>
+    <string name="log_watcher_enabled">Popup watcher enabled (%1$d terms)</string>
+    <string name="log_watcher_disabled">Popup watcher disabled</string>
+    <string name="log_import_replaced">Replaced all with %1$d flow(s)</string>
+    <string name="log_import_appended">Appended %1$d flow(s)</string>
+    <string name="log_import_watcher_suffix">, watcher updated</string>
+    <string name="log_flow_empty_steps">Current flow has no steps</string>
+    <string name="log_picker_started">Floating picker enabled</string>
+    <string name="log_picker_stopped">Floating picker stopped</string>
+    <string name="log_picker_failed">Picker failed: %1$s</string>
+    <string name="log_picker_empty">Picker: no visible text nodes found</string>
+    <string name="log_picker_captured">Picker captured %1$d node(s)</string>
+    <string name="log_picker_added">Added step: click \"%1$s\"</string>
+
+    <!-- Runner & backend logs -->
+    <string name="run_not_ready">%1$s not ready: %2$s</string>
+    <string name="run_start">Running [%1$s] via %2$s</string>
+    <string name="run_done">Flow finished (%1$d steps)</string>
+    <string name="run_cancelled">Flow stopped by user</string>
+    <string name="run_exception">Error: %1$s</string>
+    <string name="run_open_app">[%1$d] Launching: %2$s</string>
+    <string name="run_open_app_ok">[%1$d] Launched %2$s</string>
+    <string name="run_wait">[%1$d] Waiting %2$dms</string>
+    <string name="run_back">[%1$d] Pressing back</string>
+    <string name="run_input">[%1$d] Inputting text: \"%2$s\"</string>
+    <string name="run_input_ok">[%1$d] Text entered</string>
+    <string name="run_input_empty">[%1$d] Input text cannot be empty</string>
+    <string name="run_swipe">[%1$d] Swiping %2$s (%3$dms)</string>
+    <string name="run_tap">[%1$d] Tapping (%2$d, %3$d)</string>
+    <string name="run_click_empty">[%1$d] Target text cannot be empty</string>
+    <string name="run_click_start">[%1$d] Finding %2$s text%3$s: \"%4$s\"</string>
+    <string name="run_click_optional_tag"> (optional)</string>
+    <string name="run_click_found">[%1$d] Found \"%2$s\", tapping (%3$d, %4$d)</string>
+    <string name="run_click_ok">[%1$d] Tapped \"%2$s\"</string>
+    <string name="run_watcher_hit">[%1$d] Watcher dismissed \"%2$s\" (%3$d/%4$d) at (%5$d, %6$d)</string>
+    <string name="run_watcher_fail">[%1$d] Watcher tap failed: %2$s</string>
+    <string name="run_scroll">[%1$d] Not visible, scrolling down (%2$d/%3$d)</string>
+    <string name="run_bottom_reached">[%1$d] Reached bottom, retrying briefly</string>
+    <string name="run_optional_skipped">[%1$d] Optional target \"%2$s\" not found, skipped</string>
+    <string name="run_timeout">[%1$d] Timeout finding \"%2$s\"%3$s</string>
+    <string name="run_timeout_dump_err"> (last error: %1$s)</string>
+    <string name="run_timeout_visible_nodes"> | visible: %1$s</string>
+    <string name="run_fail_short_timeout">Timeout: \"%1$s\"</string>
+    <string name="run_dump_timeout">Node dump timed out</string>
+
+    <!-- Backend errors -->
+    <string name="err_target_empty">Package or component cannot be empty</string>
+    <string name="err_target_invalid">Invalid format, expected pkg or pkg/activity: %1$s</string>
+    <string name="err_launcher_missing">Launch entry not found: %1$s</string>
+    <string name="err_launch_security">Accessibility cannot start %1$s (try Root mode): %2$s</string>
+    <string name="err_activity_missing">Activity not found: %1$s</string>
+    <string name="err_launch_failed">Launch %1$s failed: %2$s</string>
+    <string name="err_a11y_disconnected">Accessibility service not connected</string>
+    <string name="err_a11y_no_nodes">No accessibility nodes in active window</string>
+    <string name="err_dump_failed">Failed to dump UI nodes: %1$s</string>
+    <string name="err_node_invalid">Invalid node bounds: %1$s</string>
+    <string name="err_click_failed">Tap failed: %1$s</string>
+    <string name="err_swipe_failed">Swipe failed: %1$s</string>
+    <string name="err_back_failed">Back failed: %1$s</string>
+    <string name="err_input_failed">Text input failed: %1$s</string>
+    <string name="err_input_no_focus">No editable focused field found</string>
+    <string name="err_shizuku_disconnected">Shizuku service not connected</string>
+    <string name="err_shizuku_no_perm">Shizuku permission not granted</string>
+    <string name="err_cmd_timeout">Command timed out (%1$dms)</string>
+</resources>
